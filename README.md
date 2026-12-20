@@ -94,5 +94,10 @@ Open **http://localhost:8000**. Data is persisted in a Docker volume (`taskflow-
 docker compose down
 
 # Stop and delete data
+6. **Access the app** in the browser at `http://<VPS-IP-or-URL>:8000` (make sure port 8000 is open or exposed).
+
+## Screenshots
+
+Deployment screenshots are available in [`docs/screenshots/`](docs/screenshots/).
 docker compose down -v
 ```
